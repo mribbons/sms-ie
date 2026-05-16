@@ -29,3 +29,5 @@ local.properties
 /app/release
 /app/legacy
 /app/standard
+user_data
+MergeExports/output
